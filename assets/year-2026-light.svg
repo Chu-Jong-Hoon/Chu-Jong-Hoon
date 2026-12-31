@@ -348,7 +348,7 @@
 <rect x="392" y="424" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="296" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="312" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
-<text x="434" y="370" font-size="12" font-weight="700" fill="#0969da">12월</text>
+<text x="434" y="370" font-size="12" font-weight="700" fill="#1f2328">12월</text>
 <rect x="466" y="376" width="13" height="13" rx="3" fill="#9be9a8" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="482" y="376" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="498" y="376" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
@@ -379,7 +379,7 @@
 <rect x="450" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="466" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="482" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
-<rect x="498" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
+<rect x="498" y="440" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <text x="24" y="496" font-size="11" fill="#8b949e">적음</text>
 <rect x="58" y="484" width="12" height="12" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="74" y="484" width="12" height="12" rx="3" fill="#9be9a8" stroke="#d1d9e0" stroke-width="0.75"/>
