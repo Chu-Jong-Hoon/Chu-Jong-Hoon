@@ -3,8 +3,8 @@
 <rect width="566" height="526" rx="12" fill="#ffffff"/>
 <text x="24" y="46" font-size="20" font-weight="700" fill="#1f2328">2027</text>
 <text x="20" y="78" font-size="12" font-weight="700" fill="#0969da">1월</text>
-<rect x="100" y="84" width="13" height="13" rx="3" fill="#9be9a8" stroke="#0969da" stroke-width="2"/>
-<rect x="116" y="84" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
+<rect x="100" y="84" width="13" height="13" rx="3" fill="#9be9a8" stroke="#d1d9e0" stroke-width="0.75"/>
+<rect x="116" y="84" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
 <rect x="20" y="100" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="36" y="100" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
 <rect x="52" y="100" width="13" height="13" rx="3" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="0.75"/>
